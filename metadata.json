@@ -1,0 +1,6 @@
+
+{
+  "name": "Vercel Mobile Troubleshooter",
+  "description": "A smart diagnostic tool to help developers solve connectivity issues when Vercel deployments fail to load on mobile devices.",
+  "requestFramePermissions": []
+}
